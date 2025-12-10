@@ -152,7 +152,7 @@ export function QRLandingPage({ onStart }: QRLandingPageProps) {
             transition={{ delay: 1 }}
             className="mb-6 text-gray-900 text-2xl sm:text-3xl font-bold tracking-tight"
           >
-             هديتك بانتظارك! 🎁
+              !هديتك بانتظارك 🎁
           </motion.h1>
           <motion.p
             initial={{ y: 10, opacity: 0 }}
