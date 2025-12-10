@@ -23,7 +23,7 @@ export function RewardCard({ reward, onClick }: RewardCardProps) {
   const handleCopyCode = (e: React.MouseEvent) => {
     e.stopPropagation();
     navigator.clipboard.writeText(reward.code);
-    toast.success('Code copied to clipboard!');
+    toast.success('تم نسخ الكود!');
   };
 
   const isExpired = reward.status === 'expired';
@@ -57,12 +57,12 @@ export function RewardCard({ reward, onClick }: RewardCardProps) {
           </div>
           {reward.status === 'revealed' && (
             <span className="px-3 py-1 rounded-full bg-blue-50 text-blue-600 text-xs">
-              Revealed
+              مكشوف
             </span>
           )}
           {isExpired && (
             <span className="px-3 py-1 rounded-full bg-gray-100 text-gray-600 text-xs">
-              Expired
+              منتهي الصلاحية
             </span>
           )}
         </div>
@@ -71,7 +71,7 @@ export function RewardCard({ reward, onClick }: RewardCardProps) {
         <div className="mb-4 p-4 rounded-xl bg-[#f9f9f9] border-2 border-dashed border-[#80c047]">
           <div className="flex items-center justify-between">
             <div>
-              <p className="text-xs text-[#6e7272] mb-1">Promo Code</p>
+              <p className="text-xs text-[#6e7272] mb-1">كود الخصم</p>
               <p className="font-mono tracking-wider text-[#1d1d1d]">{reward.code}</p>
             </div>
             <button
@@ -87,7 +87,7 @@ export function RewardCard({ reward, onClick }: RewardCardProps) {
         {/* Validity */}
         <div className="flex items-center gap-2 text-sm text-[#6e7272] mb-4">
           <Clock className="w-4 h-4" />
-          <span>Valid until {reward.validTo}</span>
+          <span>صالح حتى {reward.validTo}</span>
         </div>
 
         {/* Action button */}
@@ -95,11 +95,11 @@ export function RewardCard({ reward, onClick }: RewardCardProps) {
           <button
             onClick={(e) => {
               e.stopPropagation();
-              toast.info('Redirecting to partner website...');
+              toast.info('جارٍ التحويل إلى موقع الشريك...');
             }}
             className="w-full py-3 rounded-xl bg-[#454545] text-white hover:bg-[#353535] transition-colors flex items-center justify-center gap-2"
           >
-            Use Now
+            استخدم الآن
             <ExternalLink className="w-4 h-4" />
           </button>
         )}

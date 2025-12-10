@@ -44,8 +44,8 @@ export function MysteryCard({ onReveal }: MysteryCardProps) {
         >
           <Gift className="w-16 h-16 mb-4" />
         </motion.div>
-        <h3 className="text-center mb-2">Mystery Reward</h3>
-        <p className="text-sm opacity-90 text-center">Tap to reveal</p>
+        <h3 className="text-center mb-2">مكافأة</h3>
+        <p className="text-sm opacity-90 text-center">اضغط للكشف</p>
       </div>
       
       {/* Shine effect */}
